@@ -10,7 +10,7 @@ Programs covered:
 
 1. Data Types
 2. Type Conversion
-3. Mathematical Operations
+3. module functions in math module
 4. Operator Precedence
 
 ## Technologies Used
