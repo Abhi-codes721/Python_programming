@@ -1,0 +1,15 @@
+x=145.78
+y=int(x)
+print(y)
+p=1632740
+q=float(p)
+print(q)
+d=1234
+c=str(1234)
+print(c)
+i=5 
+j=8
+m=complex(i,j)
+print(m)
+s=bool(0)
+print(s)
